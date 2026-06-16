@@ -1,0 +1,22 @@
+# 数据库文件
+*.db
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+
+# 备份文件
+*.bak
+
+# 临时文件
+/tmp/
+
+# IDE
+.vscode/
+.idea/
+
+# Docker 构建产物不要提交
+# （Dockerfile 和 docker-compose.yml 当然要提交）

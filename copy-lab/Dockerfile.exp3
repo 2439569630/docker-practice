@@ -1,0 +1,5 @@
+FROM alpine:latest
+# 复制 src/ 目录 — 注意是复制内容！
+COPY src/ /app/
+# 验证结构
+RUN echo "=== /app ===" && ls -la /app && echo "=== /app 下没有 src/ 目录 ===" && ls /app/src 2>/dev/null || echo "(src/ 目录不存在 — 只有内容被复制进来了)"

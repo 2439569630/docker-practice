@@ -1,0 +1,7 @@
+FROM alpine:latest
+# 复制并保持原名
+COPY package.json /app/
+# 复制并重命名
+COPY config/nginx.conf /app/nginx-copy.conf
+# 验证
+RUN echo "=== /app 目录内容 ===" && ls -la /app

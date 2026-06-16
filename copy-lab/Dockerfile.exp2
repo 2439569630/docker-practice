@@ -1,0 +1,7 @@
+FROM alpine:latest
+# *.json 匹配所有 json 文件
+COPY *.json /app/
+# 目录下的所有 .js
+COPY src/*.js /app/src/
+# 验证
+RUN echo "=== /app ===" && ls /app && echo "=== /app/src ===" && ls /app/src

@@ -1,0 +1,4 @@
+FROM alpine:latest
+# ❌ 差：一次性复制所有文件
+COPY . /app/
+RUN echo "安装依赖...(模拟耗时操作)" && sleep 2

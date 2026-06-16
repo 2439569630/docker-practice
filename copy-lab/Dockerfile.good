@@ -1,0 +1,6 @@
+FROM alpine:latest
+# ✅ 好：先复制依赖定义文件
+COPY package.json package-lock.json /app/
+RUN echo "安装依赖...(模拟耗时操作)" && sleep 2
+# 再复制代码
+COPY src/ /app/src/
